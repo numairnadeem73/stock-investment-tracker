@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock Investment Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="app.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📈 Stock Investment Tracker</h1>
+            <p>Track your portfolio value with real-time calculations</p>
+        </div>
+
+        <div class="content">
+            <div class="stock-prices">
+                <h3>📊 Available Stock Prices</h3>
+                <div class="price-grid" id="priceGrid"></div>
+            </div>
+
+            <div class="input-section">
+                <div class="input-group">
+                    <div class="input-field">
+                        <label for="stockSelect">Stock Symbol</label>
+                        <select id="stockSelect">
+                            <option value="">Select a stock...</option>
+                        </select>
+                    </div>
+                    <div class="input-field">
+                        <label for="quantity">Quantity</label>
+                        <input type="number" id="quantity" placeholder="Enter shares" min="1" step="1">
+                    </div>
+                </div>
+                <button class="btn" onclick="addStock()">Add to Portfolio</button>
+                <button class="btn btn-download" onclick="downloadPortfolio()">💾 Download CSV</button>
+            </div>
+
+            <div class="portfolio" id="portfolio">
+                <h3>💼 Your Portfolio</h3>
+                <div id="portfolioItems"></div>
+            </div>
+
+            <div class="total-section">
+                <h3>Total Investment Value</h3>
+                <div class="total-value" id="totalValue">$0.00</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
